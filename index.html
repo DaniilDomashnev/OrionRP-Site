@@ -1,0 +1,384 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Orion RP — стильный RolePlay проект. Скачай клиент для ПК и Android и начни игру.">
+  <title>Orion RP | Скачать проект</title>
+  <link rel="icon" type="image/jpeg" href="src/OrionRP icon.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="bg-scene"></div>
+  <div class="bg-grid"></div>
+  <div class="bg-orb bg-orb-1"></div>
+  <div class="bg-orb bg-orb-2"></div>
+  <div class="bg-orb bg-orb-3"></div>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Orion RP">
+        <img src="src/OrionRP icon.jpg" alt="Orion RP">
+        <span class="brand-name">Orion RP</span>
+      </a>
+
+      <button class="menu-toggle" type="button" aria-label="Открыть меню" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+
+      <nav class="nav-links" aria-label="Навигация">
+        <a href="#features">Преимущества</a>
+        <a href="#showcase">Превью</a>
+        <a href="#start">Как начать</a>
+        <a href="#faq">FAQ</a>
+        <a href="#download" class="nav-cta">Скачать клиент</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero container">
+      <div class="hero-content reveal">
+
+        <p class="eyebrow">RolePlay Project</p>
+        <h1>Войди в мир<br><em>Orion RP</em><br>прямо сейчас</h1>
+        <p class="hero-sub">
+          Атмосферный RolePlay-проект с современным лаунчером, живой экономикой и мгновенным входом с ПК и телефона.
+        </p>
+
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#download">
+            <svg width="16" height="16" fill="none" viewBox="0 0 16 16"><path d="M8 2v8m0 0-3-3m3 3 3-3M3 13h10" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            Скачать клиент
+          </a>
+          <a class="btn btn-secondary" href="#showcase">Посмотреть превью</a>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-card">
+            <strong>24/7</strong>
+            <span>Онлайн сервера</span>
+          </div>
+          <div class="stat-card">
+            <strong>1K+</strong>
+            <span>Активных игроков</span>
+          </div>
+          <div class="stat-card">
+            <strong>PC + Android</strong>
+            <span>Платформы</span>
+          </div>
+        </div>
+
+        <div class="hero-tags">
+          <span>Discord Комьюнити</span>
+          <span>Быстрый лаунчер</span>
+          <span>Живые события</span>
+          <span>RP Экономика</span>
+        </div>
+      </div>
+
+      <div class="hero-visual reveal" data-delay="100">
+        <div class="chip chip-top">
+          <span class="chip-green-dot"></span>
+          Server: Online
+        </div>
+
+        <div class="launcher-card">
+          <div class="card-glow"></div>
+
+          <div class="launcher-window">
+            <div class="launcher-bar">
+              <div class="win-dots"><span></span><span></span><span></span></div>
+              <p class="launcher-title">Orion RP Launcher</p>
+              <span class="launcher-build">Build #241</span>
+            </div>
+
+            <div class="launcher-body">
+              <aside class="launcher-sidebar">
+                <div class="sidebar-logo">RP</div>
+                <nav class="sidebar-nav">
+                  <a href="#" class="active">Главная</a>
+                  <a href="#">Новости</a>
+                  <a href="#">Сервера</a>
+                  <a href="#">Настройки</a>
+                </nav>
+              </aside>
+
+              <div class="launcher-main">
+                <div class="lm-banner">
+                  <div>
+                    <p class="lm-kicker">ORION RP</p>
+                    <p class="lm-title">Запуск проекта</p>
+                    <p class="lm-sub">Быстрый вход за 1 клик</p>
+                  </div>
+                  <button class="play-btn" type="button">▶ Играть</button>
+                </div>
+
+                <div class="lm-metrics">
+                  <div class="metric">
+                    <span>Онлайн</span>
+                    <strong>1 248</strong>
+                  </div>
+                  <div class="metric">
+                    <span>Ping</span>
+                    <strong>34 ms</strong>
+                  </div>
+                  <div class="metric">
+                    <span>Статус</span>
+                    <strong class="ok">Stable</strong>
+                  </div>
+                </div>
+
+                <div class="lm-progress">
+                  <div class="progress-row">
+                    <span>Загрузка обновления</span>
+                    <strong>78%</strong>
+                  </div>
+                  <div class="progress-track">
+                    <div class="progress-fill"></div>
+                  </div>
+                </div>
+
+                <div class="lm-news">
+                  <div class="news-row"><span class="news-dot"></span><span>Новые квесты и RP-ивенты доступны</span></div>
+                  <div class="news-row"><span class="news-dot"></span><span>Оптимизация клиента для мобильных</span></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="chip chip-bottom chip-gold">
+          ✦ v2.4.1 — Season 2
+        </div>
+      </div>
+    </section>
+
+    <div class="line-deco"></div>
+
+    <!-- Download -->
+    <section id="download" class="section container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Download</p>
+        <h2>Скачать Orion RP</h2>
+        <p>Выбери платформу и начни играть за несколько минут.</p>
+      </div>
+
+      <div class="download-grid">
+        <article class="download-card reveal" data-delay="40">
+          <div class="card-platform-icon">PC</div>
+          <div class="card-head">
+            <h3>Для ПК</h3>
+            <span class="tag">Windows</span>
+          </div>
+          <p class="card-desc">Лаунчер для комфортной игры с полной графикой, автообновлениями и стабильным подключением.</p>
+          <ul class="card-features">
+            <li>Быстрая установка</li>
+            <li>Автообновления клиента</li>
+            <li>Поддержка клавиатуры и мыши</li>
+          </ul>
+          <div class="card-meta">
+            <span>Размер: ~1.8 GB</span>
+            <span>Версия: Latest</span>
+          </div>
+          <a class="btn btn-primary wide" href="#" aria-label="Скачать лаунчер для ПК">Скачать для ПК</a>
+        </article>
+
+        <article class="download-card reveal" data-delay="120">
+          <div class="card-platform-icon gold-icon">APK</div>
+          <div class="card-head">
+            <h3>Для телефона</h3>
+            <span class="tag tag-gold">Android</span>
+          </div>
+          <p class="card-desc">Мобильная версия для игры в любое время с удобным сенсорным управлением и быстрым входом.</p>
+          <ul class="card-features">
+            <li>Оптимизация под сенсор</li>
+            <li>Быстрый вход на сервер</li>
+            <li>Стабильная работа на Android</li>
+          </ul>
+          <div class="card-meta">
+            <span>Размер: ~950 MB</span>
+            <span>Android 9+</span>
+          </div>
+          <a class="btn btn-outline-cyan wide" href="#" aria-label="Скачать клиент для Android">Скачать для Android</a>
+        </article>
+      </div>
+    </section>
+
+    <div class="line-deco"></div>
+
+    <!-- Features -->
+    <section id="features" class="section container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Why Orion RP</p>
+        <h2>Почему выбирают нас</h2>
+        <p>Фокус на атмосфере, стабильности и быстром старте на любом устройстве.</p>
+      </div>
+
+      <div class="features-grid">
+        <article class="feature-card reveal">
+          <div class="feature-num">01</div>
+          <h3>Атмосферный RP-мир</h3>
+          <p>Продуманный стиль, живое взаимодействие и пространство для истории вашего персонажа.</p>
+        </article>
+        <article class="feature-card reveal" data-delay="80">
+          <div class="feature-num">02</div>
+          <h3>Стабильный клиент</h3>
+          <p>Оптимизированный запуск, автообновления и плавный игровой процесс без лишней возни.</p>
+        </article>
+        <article class="feature-card reveal" data-delay="160">
+          <div class="feature-num">03</div>
+          <h3>Быстрый старт</h3>
+          <p>Скачал, установил, зарегистрировался — вход в игру занимает буквально несколько минут.</p>
+        </article>
+      </div>
+    </section>
+
+    <div class="line-deco"></div>
+
+    <!-- Showcase -->
+    <section id="showcase" class="section container">
+      <div class="section-header reveal">
+        <p class="eyebrow">Preview</p>
+        <h2>Как выглядит Orion RP</h2>
+      </div>
+
+      <div class="showcase-grid reveal" data-delay="40">
+        <article class="show-card show-card-large">
+          <div class="show-bg show-dots"></div>
+          <div class="show-bg"></div>
+          <div class="show-content">
+            <p class="show-label">Launcher UI</p>
+            <h3 class="show-title">Современный лаунчер</h3>
+            <p class="show-sub">Быстрый запуск, обновления и статус сервера</p>
+          </div>
+        </article>
+        <article class="show-card">
+          <div class="show-bg show-bg-alt show-dots"></div>
+          <div class="show-bg show-bg-alt"></div>
+          <div class="show-content">
+            <p class="show-label">City Life</p>
+            <h3 class="show-title">Городская атмосфера</h3>
+          </div>
+        </article>
+        <article class="show-card">
+          <div class="show-bg show-dots"></div>
+          <div class="show-bg"></div>
+          <div class="show-content">
+            <p class="show-label">Events</p>
+            <h3 class="show-title">RP-ивенты</h3>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <div class="line-deco"></div>
+
+    <!-- How to start -->
+    <section id="start" class="section container">
+      <div class="start-panel reveal">
+        <div class="start-copy">
+          <p class="eyebrow">Start Guide</p>
+          <h2>Как начать играть</h2>
+          <p>Всего четыре шага — и ты уже в игре. Подходит даже для новичков.</p>
+        </div>
+        <ol class="steps">
+          <li class="step">
+            <span class="step-num">1</span>
+            <div class="step-body"><strong>Скачай клиент</strong><p>Выбери платформу и загрузи актуальную версию.</p></div>
+          </li>
+          <li class="step">
+            <span class="step-num">2</span>
+            <div class="step-body"><strong>Установи лаунчер</strong><p>Дождись загрузки файлов и завершения установки.</p></div>
+          </li>
+          <li class="step">
+            <span class="step-num">3</span>
+            <div class="step-body"><strong>Создай аккаунт</strong><p>Зарегистрируйся и войди на сервер Orion RP.</p></div>
+          </li>
+          <li class="step">
+            <span class="step-num">4</span>
+            <div class="step-body"><strong>Начни RP-историю</strong><p>Создай персонажа и погрузись в игровой мир.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <div class="line-deco"></div>
+
+    <!-- FAQ -->
+    <section id="faq" class="section container">
+      <div class="section-header reveal">
+        <p class="eyebrow">FAQ</p>
+        <h2>Частые вопросы</h2>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq-item reveal">
+          <summary>
+            Игра на проекте бесплатная?
+            <span class="faq-icon">+</span>
+          </summary>
+          <p>Наш проект полностью бесплатен. Дополнительные возможности можно получить через внутриигровую экономику.</p>
+        </details>
+        <details class="faq-item reveal" data-delay="80">
+          <summary>
+            Где взять актуальную ссылку на клиент?
+            <span class="faq-icon">+</span>
+          </summary>
+          <p>Актуальные ссылки всегда доступны на этой странице в разделе «Скачать». Используй только официальные источники.</p>
+        </details>
+        <details class="faq-item reveal" data-delay="160">
+          <summary>
+            Сайт адаптирован под мобильные устройства?
+            <span class="faq-icon">+</span>
+          </summary>
+          <p>Да, интерфейс полностью адаптивный и корректно отображается на телефонах, планшетах и ПК.</p>
+        </details>
+      </div>
+    </section>
+
+    <div class="line-deco"></div>
+
+    <!-- CTA -->
+    <section class="section container">
+      <div class="cta-panel reveal">
+        <div class="cta-copy">
+          <p class="eyebrow">Присоединяйся к Orion RP</p>
+          <h2>Готов войти в игру?</h2>
+          <p>Скачай клиент, создай персонажа и начни путь в мире Orion RP уже сегодня.</p>
+        </div>
+        <div class="cta-actions">
+          <a class="btn btn-primary" href="#download">Скачать клиент</a>
+          <a class="btn btn-secondary" href="#">Telegram</a>
+          <a class="btn btn-secondary" href="#">Discord</a>
+        </div>
+        <div class="cta-deco" aria-hidden="true">RP</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer container">
+    <div class="footer-brand">
+      <img src="src/OrionRP icon.jpg" alt="Orion RP">
+      <div>
+        <strong>Orion RP</strong>
+        <p>RolePlay project</p>
+      </div>
+    </div>
+    <nav class="footer-links">
+      <a href="#download">Скачать</a>
+      <a href="#features">Преимущества</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <p class="copyright">© 2026 Orion RP. Все права защищены.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
